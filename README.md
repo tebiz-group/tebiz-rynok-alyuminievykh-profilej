@@ -10,10 +10,7 @@
 - Тренд импорта: не растёт
 - Прогноз: Стабильный прогноз
 - Отрасль: Металлы и материалы
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 131 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 760410, 760421, 760429
 - Коды ОКПД2: 24.42.1
 
@@ -39,6 +36,35 @@
 6. Анализ B2G сегмента
 7. Прогноз рынка алюминиевых профилей в России
 
+## Игроки рынка
+
+Производители: АО `ТАТПРОФ`, ООО ` ЛПЗ ` СЕГАЛ `, ООО `ПК `РЕАЛИТ`, ООО `АГРИСОВГАЗ`, ООО `АЛУНЕКСТ`, ООО `ПКФ АЛЮМИНИЙ ВПК`, ООО `ПЕТРОКОН`, ООО `ЗАРЕМ П`, ООО `ВМК ИНВЕСТ`, ООО `МАК`
+
+Импортные бренды: ARISTO, SCHUCO, ARLIGHT, XINYIN ALUMINIUM, PROFILGLASS, YONGYE ALUMINUM, ASAS, BOYARD, WACANG, HETTICH, KOLUMAN, SCILM, ALU PRO, AL-7, ALUMIL, GUANGDONG HUACHANG GROUP, PROGRESS PROFILES, RAUMPLUS, FOSHAN GOLD BRIDGE, MAYTONI
+
+## Соседние рынки
+
+- [Алюминиевый прокат](https://tebiz.ru/mi/rynok-alyuminievogo-prokata-v-rossii)
+- [Алюминиевые листы](https://tebiz.ru/mi/rynok-alyuminievykh-listov-v-rossii)
+- [Алюминиевая фольга](https://tebiz.ru/mi/rynok-alyuminievoj-folgi-v-rossii)
+- [Алюминиевые сплавы](https://tebiz.ru/mi/rynok-alyuminievykh-splavov-v-rossii)
+
+## Справочные материалы
+
+- [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
+- [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
+- [Как посчитать ёмкость рынка](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost)
+- [Классификатор рынков](https://github.com/tebiz-group/tebiz-klassifikator-rynkov)
+- [Каталог рынков Tebiz на GitHub](https://github.com/tebiz-group/tebiz-market-catalog)
+- [Структура отчёта о рынке](https://github.com/tebiz-group/tebiz-report-template)
+- [Каталог рынков на tebiz.ru](https://tebiz.ru/mi/)
+- [Глоссарий на tebiz.ru](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка — разбор](https://tebiz.ru/emkost-rynka)
+
+## Контакт
+
+Tebiz Group — исследования товарных рынков России: [tebiz.ru](https://tebiz.ru).
+
 ## Данные для машинного чтения
 
 - data.json — структурированный паспорт рынка
@@ -49,6 +75,7 @@
 
 - **Версия 2026.1** (28.12.2026): обновление рынка по данным базы Tebiz Group.
 - **Версия 2026.2** (30.12.2026): обновление паспорта рынка и рыночных данных Tebiz Group.
+- **Версия 2027.1** (02.01.2027): обновление паспорта рынка и рыночных данных Tebiz Group.
 
 ## Лицензия
 
